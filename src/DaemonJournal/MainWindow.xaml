@@ -1,0 +1,222 @@
+<!-- Extracted from ChatGPT reconstruction chat (Parts 1-5), 2026-12-30.
+     WARNING: source PDF print clipped some long lines; obvious truncations
+     repaired, others may remain. Not verified buildable. -->
+<Window x:Class="DaemonJournal.MainWindow"
+xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+Title="Daemon Journal"
+Width="1440"
+Height="900"
+MinWidth="1100"
+MinHeight="700"
+WindowStartupLocation="CenterScreen">
+<Grid>
+<Grid.ColumnDefinitions>
+<ColumnDefinition Width="235"/>
+<ColumnDefinition Width="*"/>
+</Grid.ColumnDefinitions>
+<!-- SIDEBAR -->
+<Border Grid.Column="0"
+Background="White"
+BorderBrush="#E3E9F3"
+
+BorderThickness="0,0,1,0">
+<DockPanel Margin="14">
+<StackPanel DockPanel.Dock="Top">
+<TextBlock Text="DAEMON"
+FontSize="20"
+FontWeight="Bold"
+Foreground="#0B1A33"/
+<TextBlock Text="JOURNAL"
+FontSize="11"
+CharacterSpacing="180
+Foreground="#1A5CFF"
+Margin="0,2,0,20"/>
+<TextBlock Text="WORKSPACE"
+FontSize="10"
+FontWeight="Bold"
+Foreground="#8A97AD"
+Margin="10,0,0,8"/>
+<Button Content="▦
+
+Dashboard"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Dashboard"
+Click="Navigation_Click"
+<Button Content="▤
+
+Trades"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Trades"
+Click="Navigation_Click"
+<Button Content="◫
+
+Analytics"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Analytics"
+Click="Navigation_Click"
+<Button Content="☆
+
+Watchlist"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Watchlist"
+Click="Navigation_Click"
+<Button Content="◉
+
+Market"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Market"
+Click="Navigation_Click"
+<TextBlock Text="TRADING TOOLS"
+
+FontSize="10"
+FontWeight="Bold"
+Foreground="#8A97AD"
+Margin="10,20,0,8"/>
+<Button Content="⌁
+
+Trade Plann
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Trade Planner"
+Click="Navigation_Click"
+<Button Content="⊞
+
+Calculator"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Calculator"
+Click="Navigation_Click"
+<Button Content="◇
+
+Strategies"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Strategies"
+Click="Navigation_Click"
+<Button Content="▦
+
+Calendar"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Calendar"
+Click="Navigation_Click"
+<TextBlock Text="ACCOUNT MANAGEM
+FontSize="10"
+FontWeight="Bold"
+Foreground="#8A97AD"
+Margin="10,20,0,8"/>
+<Button Content="◉
+
+Accounts"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Accounts"
+Click="Navigation_Click"
+<Button Content="◈
+
+Risk &amp;
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Risk &amp; Prop"
+Click="Navigation_Click"
+<Button Content="▧
+
+Reports"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Reports"
+Click="Navigation_Click"
+</StackPanel>
+
+<StackPanel DockPanel.Dock="Bottom">
+<Button Content="⚙
+
+Settings"
+
+Style="{StaticResource
+NavigationButton}"
+Tag="Settings"
+Click="Navigation_Click"
+<TextBlock Text="Daemon Journal
+Foreground="#8A97AD"
+FontSize="10"
+Margin="10,12,0,0"/>
+</StackPanel>
+</DockPanel>
+</Border>
+<!-- MAIN AREA -->
+<Grid Grid.Column="1">
+<Grid.RowDefinitions>
+<RowDefinition Height="60"/>
+<RowDefinition Height="*"/>
+<RowDefinition Height="30"/>
+</Grid.RowDefinitions>
+<Border Grid.Row="0"
+Background="White"
+BorderBrush="#E3E9F3"
+BorderThickness="0,0,0,1">
+<Grid Margin="22,0">
+<Grid.ColumnDefinitions>
+<ColumnDefinition Width="*"/
+<ColumnDefinition Width="Aut
+</Grid.ColumnDefinitions>
+<TextBlock x:Name="PageTitle"
+Text="Dashboard"
+FontSize="19"
+FontWeight="SemiBold"
+VerticalAlignment="Ce
+<StackPanel Grid.Column="1"
+Orientation="Horizon
+VerticalAlignment="C
+<TextBlock x:Name="SessionTe
+Text="Session: Lo
+Foreground="#5B6B
+Margin="0,0,20,0"
+VerticalAlignment
+<TextBlock x:Name="AccountTe
+
+Text="Main Accoun
+Foreground="#0B1A
+FontWeight="SemiB
+VerticalAlignment
+</StackPanel>
+</Grid>
+</Border>
+<ScrollViewer Grid.Row="1"
+VerticalScrollBarVisibilit
+<ContentControl x:Name="PageHost"
+Margin="24"/>
+</ScrollViewer>
+<Border Grid.Row="2"
+Background="White"
+BorderBrush="#E3E9F3"
+BorderThickness="0,1,0,0">
+<Grid Margin="20,0">
+<TextBlock x:Name="FooterText"
+Text="Ready"
+FontSize="10"
+Foreground="#8A97AD"
+VerticalAlignment="Ce
+</Grid>
+</Border>
+</Grid>
+</Grid>
+</Window>

@@ -1,0 +1,25 @@
+Microsoft Visual Studio Solution File, Format Versio
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") =
+"DaemonJournal", "DaemonJournal\DaemonJournal.csproj
+4D25-4C6B-9F81-2C1F6D8A5E31}"
+EndProject
+Global
+GlobalSection(SolutionConfigurationPlatforms) =
+Debug|Any CPU = Debug|Any CPU
+Release|Any CPU = Release|Any CPU
+EndGlobalSection
+GlobalSection(ProjectConfigurationPlatforms) = p
+{B82A3E19-4D25-4C6B-9F81-2C1F6D8A5E31}.Debug
+CPU.ActiveCfg = Debug|Any CPU
+
+{B82A3E19-4D25-4C6B-9F81-2C1F6D8A5E31}.Debug
+CPU.Build.0 = Debug|Any CPU
+{B82A3E19-4D25-4C6B-9F81-2C1F6D8A5E31}.Relea
+CPU.ActiveCfg = Release|Any CPU
+{B82A3E19-4D25-4C6B-9F81-2C1F6D8A5E31}.Relea
+CPU.Build.0 = Release|Any CPU
+EndGlobalSection
+EndGlobal
