@@ -1,0 +1,2922 @@
+DaemonJournal.dll extracted printable strings (ASCII + UTF-16LE, deduplicated)
+This is a raw strings extraction, not a complete metadata/decompilation listing.
+
+   
+     
+    Settings
+   Emotion vs result
+   Equity curve
+   Mistakes
+   Open trades
+   R-multiple distribution
+   Recent trades
+   Setup checklist
+   Today
+   Win rate by grade
+   Win rate by session
+   Win rate by setup
+  <assemblyIdentity version="1.0.0.0" name="DaemonJournal.app"/>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1"><application><supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/></application></compatibility>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"/></requestedPrivileges></security></trustInfo>
+  Calm
+  MT5 not connected
+  New Trade
+ #{
+ (SQLite code 
+ ({
+ )UU
+ ){
+ *{
+ +{
+ ,(
+ ,{
+ -{
+ .{
+ /{
+ 0{
+ 2026 Dawood Tariq. All Rights Reserved.
+ 2026 Dawood Tariq. All rights reserved.
+ 3{
+ 4{
+ 5{
+ 6t
+ 8G
+ 8{
+ ;{
+ @#
+ @Y(C
+ @oy
+ @oz
+ @s1
+ @sG
+ @sp
+ ADD COLUMN 
+ Add deposit or withdrawal
+ BE
+ Ctrl+I italic 
+ Edit rules
+ FROM 
+ FROM reviews WHERE day=$d
+ L 
+ Live   7h 25m left
+ New alert
+ New strategy
+ ORDER BY 
+ ORDER BY opened DESC
+ P&L 
+ System.Windows.Media.TextOptions 
+ W 
+ WHERE state=$s
+ account
+ delayed
+ g@oz
+ k&
+ l@oz
+ lists via editor shortcuts
+ losses in a row
+ lot
+ of 
+ of $
+ per pip
+ pips
+ pips 
+ points
+ q-
+ reached 
+ used
+ w@(y
+ { 
+! <
+!)v<
+!,(
+!-N
+!Kk
+!This program cannot be run in DOS mode.
+"*v<
+"@#
+"@s1
+"@sp
+"o]
+# A
+#! 
+#!#
+#!,
+#-C
+#.:
+#00A85A
+#08784E$
+#0B1A33
+#0F4FE2
+#12B76A
+#1764F5
+#1A5CFF
+#5B6B86
+#667085
+#8A97AD
+#B9C6D9$
+#Blob
+#D5E0F2
+#E3E9F3
+#E7F8EF
+#EAF1FF
+#EEF3FB#
+#F04438
+#F28A00
+#F4F7FC
+#F79009
+#FEECEB
+#FX!
+#GUID
+#H?
+#JB?
+#Strings
+#US
+#d7*
+$, >
+$12,480.00
+$132.00
+$184.20
+$1:
+$236.00
+$318.00
+$96.50
+$;!
+$<A
+$@#
+$@(
+$@){
+$@[(
+$@o=
+$@oz
+$@s1
+$@sp
+$A 
+$`({
+$account
+$check
+$closed
+$commission
+$confidence
+$direction
+$emotion
+$entry
+$exit
+$followed
+$grade
+$id
+$lots
+$mistakes
+$mood
+$name
+$notes
+$o4
+$opened
+$pnl
+$risk
+$session
+$sleep
+$spread
+$state
+$stop
+$strategy
+$stress
+$swap
+$symbol
+$target
+%"<A
+%#333333
+%#ffffff
+%(,
+%(A
+%(Y
+%(n
+%(r
+%(t
+%5!
+%KK
+%o3
+%r 
+%r'
+%r+R
+%r.!
+%r3
+%r3T
+%r<
+%rAR
+%rG
+%rI
+%rJU
+%rKR
+%rR
+%rU
+%r[)
+%r_&
+%r_R
+%rb
+%rf
+%rn
+%rq
+%rw
+%s/
+%s<
+%sC
+%sl
+%v<
+%{w
+%{}
+&  
+& <
+&%o3
+&(3
+&*2
+&*J
+&*j
+&*sD
+&+%
+&3:
+&@#
+&@o=
+&B/!
+&oJ
+&r-
+&rC
+&rL
+&rV[
+&rW(
+&r^\
+&ra
+&ri
+&s,
+&s/
+&s5
+&s<
+&sC
+&sM
+&sR
+&sU
+&sa
+&sv
+&~/
+&~?
+&~N
+&~`
+' T>
+'(D
+'B?
+'JB?
+(@#
+(@o
+(@o=
+(@s1
+(Q0
+(\9
+(v<
+)Db
+*&<A
+*.s
+*.s>
+*@#
+*@o=
+*@oX
+*A|
+*BSJB
+*DaemonJournal.MainWindow+<<-ctor>b__45_2>d
+*DaemonJournal.MarketData+<RefreshMany>d__4
+*F(
+*Fr
+*Fr'^
+*Js
+*Vr
+*Zr
+*rI
+*rY
+*v<
++"r
++$410.00
++$820.00
++$r
++%-
++%o
++&' 
++( 
++("
++(%
++(1
++(3
++(6
++(F
++(G
++(K
++(L
++(T
++(k
+++'
+++x
++,P
++0.00;-0.00;0.00
++1R
++2R
++3R
++4R
++:& 
++<t
++H]
++JJ
++X*
++_s<
++hs
++l#
++lZ
++lZr
++o#
++oi
++s5
++vs
++ws<
++~0
++~e
++~h
++~p
++~r
++~y
++~}
+, ChangePercent = 
+, Currency = 
+, Impact = 
+, MarketState = 
+, Mid = 
+, Name = 
+, Source = 
+, Stale = 
+, Timestamp = 
+,".
+,'r
+,+!
+,/(
+,0r
+,2+,
+,75!
+,@#
+,@o=
+,@oX
+,@s1
+,@}
+,G(
+,Gd7
+,L#
+,Ms<
+,R#
+,_(
+,w(
+- 4
+-!l
+-+!
+-/+?
+-1R
+-2R
+-<A
+-DaemonJournal.MainWindow+<RefreshQuotes>d__52
+-DaemonJournal.MarketData+<UpcomingEvents>d__3
+-j8
+-os<
+-ts<
+-v8
+.5Q
+.8v<
+.@#
+.@o=
+.@oX
+.NET 8.0
+.NETCoreApp,Version=v8.0
+.cctor
+.ctor
+.json
+.text
+.w~H
+/DaemonJournal;component/app.xaml
+/DaemonJournal;component/mainwindow.xaml
+/Jc
+/W<
+0$K
+0('
+0,0,0,1q
+0,0,1,0q
+0,0,12,0q
+0,0,14,0q
+0,0,8,0q
+0.##
+0.#####
+0.0
+0.0%
+0.00
+0.01
+0.31
+0.:
+000004b0
+05B?
+0=G
+0@#
+0@o=
+0@s1
+0@sp
+0B?
+0E<A
+1 : 
+1.0
+1.0.0
+1.0.0.0
+1.2% of 5%
+10,7q
+100
+1000
+105
+12(
+12,0,0,0q
+12,10q
+12,2,12,8q
+12,6q
+12,7,12,12q
+12,8q
+13(
+13,8q
+14(
+14,8,14,12q
+1440
+15(
+16(
+16,8q
+16,9q
+18(
+18,2,0,0q
+1@o=
+1@oz
+1B?
+1Ke
+2 A
+2 f
+20,0,0,0q
+20,0q
+20q
+23(
+248
+26(
+26<A
+28,0,20,0q
+28,22,28,28q
+2@#
+2@X(B
+2@Y
+2@o=
+2@s1
+2@sG
+2DaemonJournal.TradeEditorWindow+<FindBoxes>d__17`1
+3(D
+3.1% of 10%
+30 days
+31% of 40% limit
+3B?
+3C4AD21D3E0E434B135C84861332EF53A92FE60B32B4A1E76CBB93C6177B0B8B
+44<A
+497>9
+4@#
+4@oX
+4@s1
+4@sp
+4B?
+4DaemonJournal.MainWindow+<FindVisualChildren>d__33`1
+4DaemonJournal.MainWindow+<LoadEconomicCalendar>d__92
+4N!
+5$e
+5.2% of 8%
+5008.40
+5012.40
+5022.40
+50K Phase 1
+6 of 5 minimum
+600
+650
+6@#
+6B?
+6N5
+7 days
+7".
+7(D
+7@o=
+7B?
+8 ,
+8.0.33.0
+8<,
+8@Y}
+8@o=
+8@s
+8@sp
+8B?
+8v<s
+900
+9<,
+9B?
+9http://schemas.microsoft.com/winfx/2006/xaml/presentation
+9v<
+: C
+: D
+: d
+: e
+:*v<
+:<A
+:@oy
+:B?
+:LH
+:gH
+;!i
+;$G
+;B?
+;C:
+;Mode=ReadWriteCreate
+;t7
+<)v<
+<.ctor>b__0
+<.ctor>b__1
+<.ctor>b__3_0
+<.ctor>b__45_0
+<.ctor>b__45_1
+<.ctor>b__45_2
+<.ctor>b__45_3
+<.ctor>b__45_4
+<.ctor>b__45_5
+</assembly>
+<0>__IsDigit
+<1>__Csv
+<<-ctor>b__45_2>d
+<>1__state
+<>2__current
+<>3__d
+<>3__p
+<>4__this
+<>7__wrap3
+<>8__1
+<>9
+<>9__0
+<>9__0_13
+<>9__0_16
+<>9__0_17
+<>9__1
+<>9__10
+<>9__12
+<>9__14
+<>9__15
+<>9__16_4
+<>9__16_5
+<>9__16_8
+<>9__19_1
+<>9__3_0
+<>9__3_1
+<>9__4
+<>9__45_0
+<>9__4_0
+<>9__4_1
+<>9__4_3
+<>9__58_1
+<>9__58_10
+<>9__58_2
+<>9__58_3
+<>9__58_4
+<>9__58_5
+<>9__58_6
+<>9__58_8
+<>9__58_9
+<>9__6
+<>9__60_4
+<>9__61_0
+<>9__61_1
+<>9__61_3
+<>9__61_4
+<>9__63_0
+<>9__63_1
+<>9__63_2
+<>9__65_10
+<>9__65_11
+<>9__65_9
+<>9__70_2
+<>9__70_5
+<>9__70_7
+<>9__70_8
+<>9__77_1
+<>9__77_10
+<>9__77_11
+<>9__77_12
+<>9__77_14
+<>9__77_15
+<>9__77_17
+<>9__77_18
+<>9__77_2
+<>9__77_20
+<>9__77_3
+<>9__77_4
+<>9__77_6
+<>9__77_7
+<>9__77_8
+<>9__81_3
+<>9__81_4
+<>9__81_5
+<>9__81_6
+<>9__85_0
+<>9__86_2
+<>9__86_3
+<>9__87_1
+<>9__88_1
+<>9__88_2
+<>9__88_3
+<>9__88_6
+<>9__9
+<>9__90_3
+<>9__92_1
+<>9__93_1
+<>9__93_3
+<>9__93_4
+<>9__93_5
+<>9__93_6
+<>9__93_7
+<>O
+<>c
+<>c__DisplayClass0_0
+<>c__DisplayClass0_1
+<>c__DisplayClass0_2
+<>c__DisplayClass16_0
+<>c__DisplayClass17_0
+<>c__DisplayClass19_0
+<>c__DisplayClass34_0
+<>c__DisplayClass48_0
+<>c__DisplayClass4_0
+<>c__DisplayClass51_0
+<>c__DisplayClass52_0
+<>c__DisplayClass60_0
+<>c__DisplayClass60_1
+<>c__DisplayClass60_2
+<>c__DisplayClass61_0
+<>c__DisplayClass65_0
+<>c__DisplayClass65_1
+<>c__DisplayClass65_2
+<>c__DisplayClass66_0
+<>c__DisplayClass70_0
+<>c__DisplayClass70_1
+<>c__DisplayClass77_0
+<>c__DisplayClass77_1
+<>c__DisplayClass77_2
+<>c__DisplayClass81_0
+<>c__DisplayClass84_0
+<>c__DisplayClass86_0
+<>c__DisplayClass87_0
+<>c__DisplayClass87_1
+<>c__DisplayClass90_0
+<>c__DisplayClass92_0
+<>c__DisplayClass93_0
+<>c__DisplayClass97_0
+<>c__DisplayClass97_1
+<>c__DisplayClass97_2
+<>c__DisplayClass99_0
+<>l__initialThreadId
+<>m__Finally1
+<>t__builder
+<>u__1
+<>u__2
+<?xml version="1.0" encoding="utf-8"?>
+<@oz
+<Account>k__BackingField
+<AccountsPage>b__2
+<AccountsPage>b__90_0
+<AccountsPage>b__90_1
+<AccountsPage>b__90_3
+<AnalyticsPage>b__0
+<AnalyticsPage>b__13
+<AnalyticsPage>b__16
+<AnalyticsPage>b__19
+<AnalyticsPage>b__5
+<AnalyticsPage>b__77_1
+<AnalyticsPage>b__77_10
+<AnalyticsPage>b__77_11
+<AnalyticsPage>b__77_12
+<AnalyticsPage>b__77_14
+<AnalyticsPage>b__77_15
+<AnalyticsPage>b__77_17
+<AnalyticsPage>b__77_18
+<AnalyticsPage>b__77_2
+<AnalyticsPage>b__77_20
+<AnalyticsPage>b__77_3
+<AnalyticsPage>b__77_4
+<AnalyticsPage>b__77_6
+<AnalyticsPage>b__77_7
+<AnalyticsPage>b__77_8
+<AnalyticsPage>b__9
+<AvgR>b__3_0
+<AvgR>b__3_1
+<Build>b__6_0
+<Build>b__6_1
+<BuildNavigation>b__0
+<BuildTicker>b__0
+<BuildTicker>b__1
+<CalendarPage>b__2
+<CalendarPage>b__81_0
+<CalendarPage>b__81_1
+<CalendarPage>b__81_3
+<CalendarPage>b__81_4
+<CalendarPage>b__81_5
+<CalendarPage>b__81_6
+<ChangePercent>k__BackingField
+<CheckPriceAlerts>b__0
+<Checklist>k__BackingField
+<Clone>$
+<Closed>k__BackingField
+<CommandText>k__BackingField
+<Commission>k__BackingField
+<Confidence>k__BackingField
+<Currency>k__BackingField
+<DashboardPage>b__58_0
+<DashboardPage>b__58_1
+<DashboardPage>b__58_10
+<DashboardPage>b__58_2
+<DashboardPage>b__58_3
+<DashboardPage>b__58_4
+<DashboardPage>b__58_5
+<DashboardPage>b__58_6
+<DashboardPage>b__58_7
+<DashboardPage>b__58_8
+<DashboardPage>b__58_9
+<Direction>k__BackingField
+<DrawCurve>b__61_0
+<DrawCurve>b__61_1
+<DrawCurve>b__61_3
+<DrawCurve>b__61_4
+<DrawCurve>g__Y|61_2
+<Emotion>k__BackingField
+<Entry>k__BackingField
+<Equity>b__0
+<Equity>b__19_1
+<EquityChart>b__1
+<EquityChart>b__2
+<EquityChart>b__3
+<EquityChart>b__5
+<EquityChart>b__60_4
+<EquityChart>g__SetRange|0
+<Exit>k__BackingField
+<FindBoxes>d__17`1
+<FindVisualChildren>d__33`1
+<FollowedRules>k__BackingField
+<Grade>k__BackingField
+<Id>k__BackingField
+<Impact>k__BackingField
+<Kg
+<LegacyPlannerOrCalculator>b__1
+<LegacyPlannerOrCalculator>b__10
+<LegacyPlannerOrCalculator>b__3
+<LegacyPlannerOrCalculator>b__4
+<LegacyPlannerOrCalculator>b__6
+<LegacyPlannerOrCalculator>b__70_2
+<LegacyPlannerOrCalculator>b__70_5
+<LegacyPlannerOrCalculator>b__70_7
+<LegacyPlannerOrCalculator>b__70_8
+<LegacyPlannerOrCalculator>b__9
+<LegacyPlannerOrCalculator>g__Calc|0
+<LegacyWatchlistPage>b__0
+<LegacyWatchlistPage>b__2
+<LegacyWatchlistPage>b__87_1
+<LoadEconomicCalendar>b__0
+<LoadEconomicCalendar>b__92_1
+<LoadEconomicCalendar>d__92
+<Lots>k__BackingField
+<MarketState>k__BackingField
+<MaxDd>b__2
+<MaxDd>b__4_0
+<MaxDd>b__4_1
+<MaxDd>b__4_3
+<Mid>k__BackingField
+<Mistakes>k__BackingField
+<Module>
+<Mood>k__BackingField
+<Name>k__BackingField
+<NotesRtf>k__BackingField
+<Opened>k__BackingField
+<Parameters>k__BackingField
+<Path>k__BackingField
+<PlannerOrCalculator>b__0_13
+<PlannerOrCalculator>b__0_16
+<PlannerOrCalculator>b__0_17
+<PlannerOrCalculator>b__10
+<PlannerOrCalculator>b__11
+<PlannerOrCalculator>b__12
+<PlannerOrCalculator>b__14
+<PlannerOrCalculator>b__15
+<PlannerOrCalculator>b__9
+<PlannerOrCalculator>g__AddRow|2
+<PlannerOrCalculator>g__Build|7
+<PlannerOrCalculator>g__Calculate|6
+<PlannerOrCalculator>g__ChoiceValue|4
+<PlannerOrCalculator>g__Choice|1
+<PlannerOrCalculator>g__Number|3
+<PlannerOrCalculator>g__SelectMode|8
+<PlannerOrCalculator>g__Symbol|5
+<PlannerOrCalculator>g__TextField|0
+<Pnl>k__BackingField
+<PopulateStrategyDetail>b__0
+<PopulateStrategyDetail>b__1
+<PopulateStrategyDetail>b__86_2
+<PopulateStrategyDetail>b__86_3
+<PrintReport>b__0
+<PrintReport>b__93_1
+<PrintReport>b__93_3
+<PrintReport>b__93_4
+<PrintReport>b__93_5
+<PrintReport>b__93_6
+<PrintReport>b__93_7
+<PrintReport>g__Line|2
+<PrivateImplementationDetails>
+<PromptWindow>b__0
+<RefreshMany>b__4_0
+<RefreshMany>d__4
+<RefreshQuotes>b__0
+<RefreshQuotes>d__52
+<ReportsPage>b__0
+<ReportsPage>b__1
+<ReportsPage>b__16_4
+<ReportsPage>b__16_5
+<ReportsPage>b__16_8
+<ReportsPage>b__2
+<ReportsPage>b__3
+<ReportsPage>b__6
+<ReportsPage>b__7
+<RiskPage>b__88_0
+<RiskPage>b__88_1
+<RiskPage>b__88_2
+<RiskPage>b__88_3
+<RiskPage>b__88_4
+<RiskPage>b__88_5
+<RiskPage>b__88_6
+<RiskPercent>k__BackingField
+<Session>k__BackingField
+<SettingsPage>b__0
+<SettingsPage>b__1
+<SettingsPage>b__2
+<SettingsPage>b__3
+<SettingsPage>b__4
+<SettingsPage>b__5
+<ShowStrategy>b__85_0
+<Sleep>k__BackingField
+<Source>k__BackingField
+<Spread>k__BackingField
+<Stale>k__BackingField
+<State>k__BackingField
+<Stop>k__BackingField
+<StrategiesPage>b__1
+<StrategiesPage>b__84_0
+<Strategy>k__BackingField
+<Stress>k__BackingField
+<Swap>k__BackingField
+<Symbol>k__BackingField
+<Target>k__BackingField
+<Time>k__BackingField
+<Timestamp>k__BackingField
+<TodayCard>b__63_0
+<TodayCard>b__63_1
+<TodayCard>b__63_2
+<TradeCard>b__0
+<TradesPage>b__1
+<TradesPage>b__12
+<TradesPage>b__2
+<TradesPage>b__3
+<TradesPage>b__4
+<TradesPage>b__5
+<TradesPage>b__6
+<TradesPage>b__65_10
+<TradesPage>b__65_11
+<TradesPage>b__65_9
+<TradesPage>b__7
+<TradesPage>b__8
+<TradesPage>g__Refresh|0
+<Transaction>k__BackingField
+<UpcomingEvents>d__3
+<WatchlistPage>b__0
+<WatchlistPage>b__1
+<WatchlistPage>b__2
+<WatchlistPage>b__4
+<WatchlistPage>b__5
+<WatchlistPage>g__Toggle|3
+<assembly manifestVersion="1.0" xmlns="urn:schemas-microsoft-com:asm.v1">
+<c>5__3
+<connection>P
+<i>5__2
+<response>5__2
+<statement>P
+=o0
+> v
+>?!
+>@#
+>@(
+>@o=
+>B?
+>gH
+?(E
+?6z
+?@s
+?J*
+?X}
+?Z(k
+?Zoz
+?oA
+?oy
+?s1
+?sp
+?})
+@()
+@(y
+@(z
+@({
+@*{
+@+{
+@,{
+@-{
+@.{
+@/{
+@0{
+@1{
+@2{
+@3{
+@4{
+@9{
+@:{
+@<{
+@BJ
+@P@#
+@P@s
+@S!
+@Y(k
+@Z@sY
+@[(
+@[X
+@[Y
+@`@oz
+@gH
+@j@oz
+@oA
+@s1
+@sG
+@sp
+@v<
+@}.
+@}/
+@}0
+@}1
+A F
+A G
+A I
+A K
+A N
+A Q
+A S
+A Y
+A Z
+A [
+A ^
+A s
+A x
+A y
+A z
+A {
+A |
+A+G
+A5B?
+A:Q0
+A;n
+A@(O
+A@oz
+ALTER TABLE 
+Abs
+Account
+Account balance
+AccountBalance
+AccountSelector
+AccountSelector_SelectionChanged
+Accounts
+AccountsPage
+Across closed trades
+Action
+Add
+Add symbol
+Add symbol, e.g. XAUUSD, NVDA, OGDC
+Add to Trade Planner
+AddCombo
+AddDays
+AddField
+AddHours
+AddMonths
+AddWithValue
+Alerts are stored in your journal. Windows notifications will appear when alert rules are connected.
+All
+All accounts
+All time
+AmberBrush
+America/New_York
+Amount
+Amount (positive deposit, negative withdrawal)
+Analytics
+AnalyticsPage
+Any
+App
+Appearance
+Append
+AppendChild
+AppendFormatted
+AppendLine
+AppendLiteral
+Application
+ApplyThemeAndRestart
+ArrayEnumerator
+AsEnumerable
+Asia
+Asia Range Break
+Asia/Karachi
+Ask for PIN every time the app opens
+Assembly Version
+AssemblyCompanyAttribute
+AssemblyConfigurationAttribute
+AssemblyCopyrightAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+AssemblyProductAttribute
+AssemblyTitleAttribute
+AsyncStateMachineAttribute
+AsyncTaskMethodBuilder
+AsyncTaskMethodBuilder`1
+AsyncVoidMethodBuilder
+Auto
+Auto=
+Average
+Average R
+AvgR
+AwaitUnsafeOnCompleted
+B&|
+B7L
+B=t
+B@oz
+BDN
+BTC
+BTCUSD
+Back up journal database
+Back up now
+BackgroundProperty
+Backup restored. Restart the app to reload it.
+BackupDatabase
+Balance curve
+Balance history
+BarCard
+BeginTransaction
+Biggest mistake
+BindString
+BitOperations
+BlockCollection
+BlueBrush
+BlueBrush#
+BlueColor 
+Body
+Bold"
+Border
+Breaker
+BrushConverter
+Brushes
+Build
+BuildNavigation
+BuildTicker
+ButtonBase
+ButtonTemplate
+Buy
+Byte
+C:\Users\s2\Documents\Codex\2026-11-05\act-as-an-expert-punjab-board\outputs\DaemonJournal.Desktop\obj\Release\net8.0-windows\win-x64\DaemonJournal.pdb
+C@Y
+C@Y*
+C@YZY#
+C@oz
+CHoCH
+CHoCH confirmed
+COMMIT
+CREATE TABLE IF NOT EXISTS accounts(name TEXT PRIMARY KEY,type TEXT,balance REAL,currency TEXT,leverage REAL);
+CREATE TABLE IF NOT EXISTS alerts(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT,condition TEXT,price REAL,enabled INTEGER DEFAULT 1);
+CREATE TABLE IF NOT EXISTS flows(id INTEGER PRIMARY KEY AUTOINCREMENT,account TEXT,day TEXT,type TEXT,amount REAL,note TEXT);
+CREATE TABLE IF NOT EXISTS reviews(day TEXT PRIMARY KEY,well TEXT,mistake TEXT,focus TEXT);
+CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY,value TEXT);
+CREATE TABLE IF NOT EXISTS strategies(name TEXT PRIMARY KEY,state TEXT,rules TEXT,notes TEXT);
+CREATE TABLE IF NOT EXISTS trades(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT);
+CREATE TABLE IF NOT EXISTS trades(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT,direction TEXT,state TEXT,account TEXT,strategy TEXT,session TEXT,grade TEXT,entry REAL,stop REAL,target REAL,exit REAL,lots REAL,risk_pct REAL,spread REAL,swap REAL,commission REAL,pnl REAL,mood REAL,confidence REAL,sleep REAL,stress REAL,followed INTEGER,emotion TEXT,mistakes TEXT,notes_rtf TEXT,checklist INTEGER,opened TEXT,closed TEXT);
+CREATE TABLE IF NOT EXISTS watchlist(symbol TEXT PRIMARY KEY);
+CS$<>8__locals1
+CS$<>8__locals2
+CSV files|*.csv
+Cache
+Calculator
+CalculatorPage
+Calendar
+CalendarPage
+Calm
+Cancel
+CancellationToken
+Canvas
+CanvasBrush
+CanvasBrush 
+CanvasBrush#
+Card
+CardBrush
+CardBrush 
+Center=
+CenterScreen=
+Change
+Change PIN
+Char
+Check
+CheckBox
+CheckPriceAlerts
+Chip
+Clamp
+Clear
+ClearType=
+Close
+Closed
+Closed P&L
+Closed at
+Closed trades
+Closed trades will appear here
+Closed trades: 
+Color 
+Colors
+ColumnDefinition
+ColumnDefinitionCollection
+ColumnDefinitions
+Combine
+ComboBox
+Commission
+Commit
+CommonDialog
+CompanyName
+CompilationRelaxationsAttribute
+CompilerGeneratedAttribute
+Concat
+ConcurrentDictionary`2
+Confidence (1-5)
+Confident
+Connecting
+Connection and backup
+Consistency
+Contains
+ContainsKey
+ContentPresenter
+ContentScroll
+Contract size
+ControlTemplate
+Convert
+ConvertFromString
+ConvertTime
+Copy
+CornerRadius
+CornerRadius$
+CornerRadiusProperty
+Could not import this file: 
+Create
+CreateCommand
+CreateDirectory
+CultureInfo
+Currency
+Currency and time
+Currency_Click
+Cursor$
+Cursors
+Cv<"
+D  Daemon Journal
+D.w
+D2t
+D4B?
+D9gH
+D@oz
+DELETE FROM trades WHERE id=$i
+DELETE FROM watchlist WHERE symbol=$s
+Daemon Journal
+Daemon Journal 
+Daemon Journal PIN
+Daemon Journal backup|*.db
+Daemon Journal could not open its local database.
+DaemonJournal
+DaemonJournal.App
+DaemonJournal.MainWindow
+DaemonJournal.dll
+DaemonJournal.g.resources
+Daily drawdown
+Daily loss limit
+Daily loss used      
+Daily review
+Daily review saved.
+Dark
+Dark theme
+Dashboard
+DashboardPage
+Data Source=
+DataFormats
+Database error
+Date range
+DateTime
+DateTimeOffset
+DateTimeStyles
+Dawood Tariq
+DaysInMonth
+Dd7&
+DebuggableAttribute
+DebuggerHiddenAttribute
+DebuggerNonUserCodeAttribute
+DebuggingModes
+Deconstruct
+Decorator
+DefaultInterpolatedStringHandler
+Definition
+Delayed
+Delete
+DependencyObject
+DependencyProperty
+Deposit
+Deposits and withdrawals
+Deserialize
+Direction
+DirectoryInfo
+Disabled=
+DispatcherObject
+DispatcherOperation
+DispatcherTimer
+Display currency
+Display=
+Distinct
+Dll
+DockPanel
+Doubts before entry
+Download PDF report
+DrawCurve
+E8v<
+E<A
+E@#
+E@o=
+E@oz
+EURUSD
+Economic calendar
+Economic calendar and quotes require an internet connection. Market prices are provided by BiQuote.
+EconomicRelease
+Edit trade
+EditRiskRules
+EditTrade
+EditorBrowsableAttribute
+EditorBrowsableState
+Ellipse
+Emotion
+EmptyCard
+EndsWith
+EnsureColumns
+EnsureSufficientExecutionStack
+Enter your PIN
+Entered early
+Entry price
+EnumerateArray
+EnumerateObject
+Environment
+Equals
+Equity
+Equity vs drawdown floor
+EquityChart
+EscapeDataString
+Europe/London
+Event
+Execute
+ExecuteNonQuery
+ExecuteReader
+ExecuteScalar
+Execution
+Exit price
+Exited early
+Expectancy
+Export CSV
+Export JSON
+ExportCsv
+ExportJson
+F@X(C
+F@sY
+F@sn
+FI*
+FOMO
+FVG
+FVG at entry
+False
+Fearful
+FieldBox
+FieldBox 
+FileDescription
+FileVersion
+FindBoxes
+FindResource
+FindSystemTimeZoneById
+FindVisualChildren
+First
+FirstOrDefault
+Floor
+FlowDocument
+FontWeights
+Formatting: Ctrl+B bold 
+FrameworkDisplayName
+FrameworkElement
+FrameworkElementFactory
+FrameworkTemplate
+Fri
+From peak equity
+FromMilliseconds
+FromRgb
+FromSeconds
+Func`2
+Func`3
+G H
+G(?
+G@oz
+GBPUSD
+Generate report
+GeneratedCodeAttribute
+Get
+GetAsync
+GetAwaiter
+GetBoolean
+GetBytes
+GetChild
+GetChildrenCount
+GetColumn
+GetDirectoryName
+GetDouble
+GetFolderPath
+GetHashCode
+GetInt64
+GetResult
+GetString
+GetTypeFromHandle
+GetValueOrDefault
+Grade
+GradeBadge
+Greedy
+GridLength
+GridUnitType
+Gross profit / loss
+GroupBy
+H  8
+H \
+H@o=
+H@sn
+H@sp
+HTF bias aligned
+Hand
+HashSet`1
+HeaderedContentControl
+Hesitant
+Hidden=
+HistogramCard
+Horizontal=
+HorizontalAlignmentProperty
+HorizontalContentAlignmentProperty
+HttpClient
+HttpContent
+HttpResponseMessage
+I1B?
+I7;
+I<`
+IAsyncStateMachine
+IB?
+IComponentConnector
+IDS
+IDisposable
+IDocumentPaginatorSource
+IEnumerable
+IEnumerable`1
+IEnumerator
+IEnumerator`1
+IEqualityComparer`1
+IEquatable`1
+IFormatProvider
+IGrouping`2
+INSERT INTO alerts(symbol,condition,price,enabled) VALUES($s,$c,$p,1)
+INSERT INTO flows(account,day,type,amount,note) VALUES($a,$d,$t,$v,$n)
+INSERT INTO reviews(day,well,mistake,focus) VALUES($d,$w,$m,$f) ON CONFLICT(day) DO UPDATE SET well=$w,mistake=$m,focus=$f
+INSERT INTO settings(key,value) VALUES($k,$v) ON CONFLICT(key) DO UPDATE SET value=excluded.value
+INSERT INTO trades(id,symbol,direction,state,account,strategy,session,grade,entry,stop,target,exit,lots,risk_pct,spread,swap,commission,pnl,mood,confidence,sleep,stress,followed,emotion,mistakes,notes_rtf,checklist,opened,closed) VALUES($id,$symbol,$direction,$state,$account,$strategy,$session,$grade,$entry,$stop,$target,$exit,$lots,$risk,$spread,$swap,$commission,$pnl,$mood,$confidence,$sleep,$stress,$followed,$emotion,$mistakes,$notes,$check,$opened,$closed) ON CONFLICT(id) DO UPDATE SET symbol=excluded.symbol,direction=excluded.direction,state=excluded.state,account=excluded.account,strategy=excluded.strategy,session=excluded.session,grade=excluded.grade,entry=excluded.entry,stop=excluded.stop,target=excluded.target,exit=excluded.exit,lots=excluded.lots,risk_pct=excluded.risk_pct,spread=excluded.spread,swap=excluded.swap,commission=excluded.commission,pnl=excluded.pnl,mood=excluded.mood,confidence=excluded.confidence,sleep=excluded.sleep,stress=excluded.stress,followed=excluded.followed,emotion=excluded.emotion,mistakes=excluded.mistakes,notes_rtf=excluded.notes_rtf,checklist=excluded.checklist,opened=excluded.opened,closed=excluded.closed
+INSERT OR IGNORE INTO accounts(name,type,balance,currency,leverage) VALUES('Live','Live',12480,'USD',100),('Demo','Demo',50000,'USD',100),('Prop','Prop',50000,'USD',100);
+INSERT OR IGNORE INTO settings(key,value) VALUES('currency','USD'),('activeAccount','Live'),('theme','Light'),('timezone','Asia/Karachi'),('usdPkrRate',''),('pin',''),('dailyLimit','600'),('maxTrades','5'),('backup','');
+INSERT OR IGNORE INTO strategies(name,state,rules,notes) VALUES($n,'Active','','')
+INSERT OR IGNORE INTO strategies(name,state,rules,notes) VALUES('London Sweep','Active','HTF bias aligned\nLiquidity swept\nCHoCH confirmed\nFVG at entry\nInside killzone',''),('NY Reversal','Active','',''),('Asia Range Break','Testing','',''),('Old Breaker Model','Retired','','');
+INSERT OR IGNORE INTO watchlist(symbol) VALUES($s)
+INSERT OR IGNORE INTO watchlist(symbol) VALUES('XAUUSD'),('EURUSD'),('GBPUSD'),('US30'),('NAS100'),('BTCUSD'),('NVDA'),('OGDC');
+INTEGER DEFAULT 0
+INTEGER DEFAULT 1
+IOrderedEnumerable`1
+IReadOnlyDictionary`2
+Icons
+Ignored bias
+Impact
+Import CSV / JSON
+Import completed.
+ImportFile
+ImportTrades
+Include equity curve
+Include mistakes summary
+Include trade list
+IndexOf
+Initialize
+InitializeArray
+InitializeComponent
+InkBrush
+InkBrush 
+Inline
+InputField
+Inputs
+Insert
+Inside killzone
+Int32
+IntPtr
+InternalName
+InvokeAsync
+IsDBNull
+IsExternalInit
+IsMouseOver$
+IsMouseOverProperty
+IsNullOrEmpty
+IsNullOrWhiteSpace
+Item1
+Item2
+Item3
+Item4
+ItemCollection
+ItemsControl
+IteratorStateMachineAttribute
+J@oz
+JB?
+JPY
+JSON files|*.json
+Journal data|*.json;*.csv
+Journal overview
+JournalStore
+JsonDocument
+JsonDocumentOptions
+JsonElement
+JsonProperty
+JsonSerializer
+JsonSerializerOptions
+K".
+K@sn
+KB?
+K\t|
+Key
+KeyCollection
+KeyValuePair`2
+Kpi
+K}@
+L@sn
+Last known quote
+Left=
+LegacyPlannerOrCalculator
+LegacyWatchlistPage
+LegalCopyright
+Lessons learned
+Leverage (1:x)
+Light
+Light theme
+LineBrush
+LineBrush 
+LineBrush#
+Liquidity Sweep
+Liquidity swept
+List`1
+Live
+Live FX, metals, crypto and index quotes use the free BiQuote feed. Some symbols (including OGDC) are not covered.
+Live account
+Load
+LoadComponent
+LoadEconomicCalendar
+Loading upcoming economic releases
+London
+London 
+London Sweep
+LossBrush
+LossBrush 
+LossSoftBrush 
+Lot Size
+Lot size
+M@sn
+MMM d
+MMMM yyyy
+MSBAML
+Main
+MainWindow.xaml
+Margin
+Market
+Market feed
+MarketData
+MarketPage
+MarketQuote
+Marshal
+Math
+Max
+Max drawdown
+Max trades
+MaxDd
+Maximized=
+Maximum trades per day
+MbP?+
+MemoryStream
+MessageBox
+MessageBoxButton
+MessageBoxImage
+MessageBoxResult
+Microsoft.Win32
+Min
+MinValue
+Mistake
+Mistakes summary
+Mon
+Money
+Mood (1-5)
+MouseButtonEventArgs
+MouseButtonEventHandler
+MoveNext
+Moved stop loss
+MutedBrush
+MutedBrush 
+N"F
+N(D
+N@(
+NAS
+NAS100
+NI*
+NI>
+NLH
+NSystem.Xaml, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+NVDA
+NWindowsBase, Version=8.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35
+NY Reversal
+Name
+Name$
+Names
+Native
+Navigation
+NavigationButton
+Net P&L
+Net P&L: 
+New York
+New strategy
+New trade
+NewTrade_Click
+No matching trades
+No open trades yet
+No quote 
+No upcoming releases are available right now.
+NotSupportedException
+Note
+Notes
+Notification_Click
+Notifications
+NullableAttribute
+NullableContextAttribute
+Nullable`1
+NumberStyles
+O$@={
+O$A
+O2t
+OGDC
+ObjectEnumerator
+OfType
+OnStartup
+Opacity$
+Open
+OpenFileDialog
+OpenTradesCard
+Opened at
+Optional note
+Order Block
+OrderBy
+Orientation
+Orientation$
+OriginalFilename
+Outline
+OutlineButton
+Oversized
+P&L
+P&L  
+P@sn
+PADPADP
+PART_Track
+PIN
+PIN saved.
+PKR
+PRAGMA journal_mode=WAL;
+PRAGMA table_info(
+Padding
+Padding$
+PaddingProperty
+PageContent
+PageHeading
+Pages
+Pair
+Pakistan Standard Time
+Paragraph
+ParseCsv
+PasswordBox
+Pause
+PenLineJoin
+Per trade
+Picker
+PinWindow
+Pip size
+Pip value
+Pip value per lot
+Pips
+PkrButton
+PlacementMode
+Plan
+Plan inputs
+Plan summary
+Planned
+Play
+Point
+Point size
+PointCollection
+Polyline
+PopCount
+PopulateStrategyDetail
+Popup
+Potential P&L
+Potential profit
+Prepare
+PresentationBuildTasks
+PresentationCore
+PresentationFramework
+Price
+Price alert 
+Price alert thresholds can be saved once a live price source is connected.
+Price alerts
+Primary
+PrimaryButton
+PrimaryButton#
+PrintDialog
+PrintDocument
+PrintMembers
+PrintReport
+ProductName
+ProductVersion
+Profit factor
+Profit target
+ProfitBrush
+ProfitBrush 
+ProfitBrush#
+ProfitSoftBrush 
+ProfitSoftBrush#
+ProgressBar
+PromptWindow
+Prop challenge
+Property
+Psychology
+PtrToStringUTF8
+Q/B?6
+Q@sY
+Q@sn
+Quote provider not connected
+Quotes unavailable until a data provider is connected.
+R7:
+REAL DEFAULT 0
+REAL DEFAULT 1
+REAL DEFAULT 100
+REAL DEFAULT 2
+REAL DEFAULT 3
+ROLLBACK
+RSDS
+RSTV_
+RangeBase
+Read
+ReadAllLines
+ReadAllText
+ReadAsStringAsync
+ReadNotes
+ReadTrade
+RecentTradesCard
+Recorded trades
+Rectangle
+RefSafetyRulesAttribute
+RefreshMany
+RefreshQuotes
+Release
+Remove
+Replace
+Replace the current journal with this backup?
+Reports
+ReportsPage
+Required margin
+ResourceDictionary
+Resources
+Restore backup
+Restore journal backup
+RestoreDatabase
+Results
+Revenge
+Reverse
+ReviewText
+RichTextBox
+Risk
+Risk %
+Risk & Prop
+Risk:Reward
+RiskMultiple
+RiskPage
+RoutedEventArgs
+RoutedEventHandler
+RowCard
+RowDefinition
+RowDefinitionCollection
+RowDefinitions
+Rules checklist
+Run
+RuntimeCompatibilityAttribute
+RuntimeFieldHandle
+RuntimeHelpers
+RuntimeTypeHandle
+S4B?
+S@s
+SELECT 
+SELECT balance FROM accounts WHERE name=$n
+SELECT day,type,amount,note FROM flows WHERE account=$a ORDER BY day DESC LIMIT 10
+SELECT id,symbol,condition,price FROM alerts WHERE enabled=1
+SELECT id,symbol,condition,price,enabled FROM alerts
+SELECT id,symbol,direction,state,account,strategy,session,grade,entry,stop,target,exit,lots,risk_pct,spread,swap,commission,pnl,mood,confidence,sleep,stress,followed,emotion,mistakes,notes_rtf,checklist,opened,closed FROM trades
+SELECT state,rules,notes FROM strategies WHERE name=$n
+SELECT value FROM settings WHERE key=$k
+SHA256
+SL distance
+SPresentationCore, Version=8.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35
+SQLite error
+STAThreadAttribute
+Sat
+Save
+Save alert
+Save as Planned
+Save exchange rate
+Save review
+Save strategy
+Save trade
+SaveFileDialog
+SaveFlow
+SaveReview
+Saved
+ScrollToHorizontalOffset
+ScrollToTop
+ScrollViewer
+Search trades
+SecondaryBrush
+SecondaryBrush 
+Security
+Segoe UI
+Segoe UI)
+Select
+SelectField
+SelectMany
+SelectionChangedEventArgs
+SelectionChangedEventHandler
+Sell
+SemiBold"
+Serialize
+Session
+Session clock (PKT)
+SessionLabel
+Set
+Set PIN
+Set a 4 digit PIN
+SetColumn
+SetColumnSpan
+SetDock
+SetException
+SetLeft
+SetNavForeground
+SetResult
+SetRow
+SetStateMachine
+SetTheme
+SetTop
+SetValue
+Setter
+SetterBase
+SetterBaseCollection
+Settings
+SettingsNav
+SettingsNav_Click
+SettingsPage
+Setup checklist
+Setup grade  
+Setup grade  A
+Setup grade  C
+Shape
+Show
+ShowDialog
+ShowPage
+ShowPinGate
+ShowStrategy
+Shutdown
+Single
+SizeChangedEventArgs
+SizeChangedEventHandler
+Skip
+Sleep (1-5)
+SnapsToDevicePixels$
+SoftBlueNav
+SoftBlueNav 
+SolidColorBrush
+Spec
+SpecialFolder
+Split
+Spread
+Spread / commission
+SqliteCommand
+SqliteConnection
+SqliteDataReader
+SqliteException
+SqliteParameterCollection
+SqliteTransaction
+StackPanel
+StartsWith
+StartupEventArgs
+State
+Stop distance
+Stop loss
+Strategies
+StrategiesPage
+Strategy
+Strategy name
+Strategy saved.
+Stress (1-5)
+StringBuilder
+StringComparer
+StringComparison
+StringFileInfo
+StringSplitOptions
+Substring
+Sum
+SummaryRow
+Sun
+SupportedOSPlatformAttribute
+Swap
+Symbol
+Symbol                         Price                           Change
+Symbol = 
+Symbol, e.g. XAUUSD or NVDA
+Symbol,Direction,State,Account,Strategy,Grade,Entry,Stop,Target,Exit,Lots,P&L,Opened,Closed,Notes
+System
+System.CodeDom.Compiler
+System.Collections
+System.Collections.Concurrent
+System.Collections.Generic
+System.Collections.Generic.IEnumerable<T>.GetEnumerator
+System.Collections.Generic.IEnumerator<T>.Current
+System.Collections.Generic.IEnumerator<T>.get_Current
+System.Collections.IEnumerable.GetEnumerator
+System.Collections.IEnumerator.Current
+System.Collections.IEnumerator.Reset
+System.Collections.IEnumerator.get_Current
+System.Collections.ObjectModel
+System.ComponentModel
+System.ComponentModel.TypeConverter
+System.Diagnostics
+System.Globalization
+System.IDisposable.Dispose
+System.IO
+System.Linq
+System.Media
+System.Net.Http
+System.Numerics
+System.Reflection
+System.Runtime
+System.Runtime.CompilerServices
+System.Runtime.InteropServices
+System.Runtime.Versioning
+System.Text
+System.Text.Encoding.Extensions
+System.Text.Json
+System.Threading
+System.Threading.Tasks
+System.Windows
+System.Windows.Controls
+System.Windows.Controls.Primitives
+System.Windows.Documents
+System.Windows.Extensions
+System.Windows.Input
+System.Windows.Markup
+System.Windows.Markup.IComponentConnector.Connect
+System.Windows.Media
+System.Windows.Shapes
+System.Windows.Threading
+System.Xaml
+SystemSound
+SystemSounds
+T W
+T X
+T1B?
+T@o)
+T@s
+TEXT DEFAULT ''
+TEXT DEFAULT 'Active'
+TEXT DEFAULT 'Buy'
+TEXT DEFAULT 'C'
+TEXT DEFAULT 'Calm'
+TEXT DEFAULT 'Closed'
+TEXT DEFAULT 'Live'
+TEXT DEFAULT 'London'
+TEXT DEFAULT 'USD'
+TP distance
+TabControl
+TabItem
+Take
+Take profit
+TakeLast
+TakeWhile
+TargetFrameworkAttribute
+TargetName 
+TargetPlatformAttribute
+TargetType
+TaskAwaiter
+TaskAwaiter`1
+Task`1
+TemplateBindingExtension
+TextBlock
+TextBoxBase
+TextChangedEventArgs
+TextChangedEventHandler
+TextElement
+TextElementCollection`1
+TextFormattingMode$
+TextPointer
+TextRange
+TextRenderingMode$
+That PIN is not correct.
+ThemeColor
+This symbol has no quote from the selected free market feed
+Threshold price
+Thu
+Thumb 
+Ticker
+TickerScroll
+Tilt status
+Time (PKT)
+Time = 
+TimeSpan
+TimeZoneInfo
+Title$
+ToArray
+ToDouble
+ToList
+ToLocalTime
+ToLowerInvariant
+ToString
+ToStringAndClear
+ToTitleCase
+ToUpperInvariant
+Today
+TodayCard
+ToggleButton
+Tomorrow's focus
+Trade Planner
+Trade limit
+Trade list
+Trade thesis
+TradeCard
+TradeEditorWindow
+TradePlannerPage
+TradeRecord
+Trades
+Trades taken
+Trades today
+Trades today: 
+TradesPage
+Trading days
+Translation
+Trigger
+TriggerBase
+TriggerCollection
+Triggers
+Trim
+True
+Try another filter or create a new trade.
+TryGetProperty
+TryGetValue
+TryParse
+TryParseExact
+Tue
+TupleElementNamesAttribute
+U*v<
+U@oz
+UA9
+UF]!
+UHb
+UIElement
+UIElementCollection
+UPDATE accounts SET balance=balance+$v WHERE name=$a
+UPDATE alerts SET enabled=$e WHERE id=$id
+UPDATE strategies SET state='Active',rules=$r,notes=$n WHERE name=$name
+US30
+USD
+USD amount
+USD limit
+USD to PKR exchange rate
+UTC
+UTF8Encoding
+Unavailable
+UniformGrid
+Unlock
+Untagged
+UpcomingEvents
+UpdateSession
+UpdateWatchValue
+UriKind
+UsdButton
+UseLayoutRounding$
+V-B?
+V/B?
+V@sY
+VS_VERSION_INFO
+Val
+Value
+ValueTuple`2
+ValueTuple`3
+ValueTuple`4
+ValueType
+VarFileInfo
+VerticalAlignmentProperty
+VisualTreeHelper
+W@ou
+Waiting for quote
+Waiting for the live quote feed
+Watchlist
+Wed
+What went well
+Where
+White
+Win rate
+Win rate: 
+WindowStartupLocation$
+WindowState$
+Windows7.0
+WindowsBase
+Withdrawal
+WrapNonExceptionThrows
+WrapPanel
+WriteAllText
+X )UU
+X(;
+X*6
+XAU
+XAUUSD
+XPresentationFramework, Version=8.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35
+X}{
+Y(C
+Y([
+Y>&
+Y@(
+Y@(E
+Y@(O
+Y@Z
+Y@Z#
+Y@Z#:
+Y@Z(k
+Y@Z+
+Y@[
+Y@[o
+Y@oV
+Y@oz
+Y@r
+Y@sY
+YI2
+YTD
+Yl[X
+Yo1
+Your equity curve will appear here as closed trades are recorded.
+Z(D
+Z+M
+Z/<A
+Z?o
+Z[#
+Z[+
+Zero
+Zr~
+[$3
+[(;
+[(L
+[@Z#
+[@sY
+\ b
+\E?
+]$@
+](;
+^".
+^"3
+^B<,
+_,'
+__StaticArrayInitTypeSize=56
+_b*
+_b_
+_b`o
+_contentLoaded
+`){
+`*{
+`+{
+`,{
+`-{
+`.rsrc
+`.{
+`/{
+`0{
+`1{
+`3{
+`4{
+`5{
+`6{
+`7{
+`8{
+`9{
+`:{
+`;3
+`;d
+`;n
+`;{
+`>{
+`}@(z
+a!.
+a1B?
+a6K
+aCL
+aSystem.Windows.Controls.Ribbon, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+accent
+account
+accounts
+active
+activeAccount
+add_Checked
+add_Click
+add_Closed
+add_Loaded
+add_MouseLeftButtonUp
+add_MouseRightButtonUp
+add_SelectionChanged
+add_SizeChanged
+add_TextChanged
+add_Tick
+add_Unchecked
+alerts
+amount
+app.baml
+arg
+b-*
+b@(
+b@sY
+backup
+badges
+balance
+bold
+bottom
+boxes
+c!}
+callback
+card
+cards
+chart
+check
+checklist
+checklistBoxes
+checks
+child
+closed
+column
+columns
+commission
+condition
+confidence
+connection
+connectionId
+connectionString
+contract
+control
+convert
+currency
+curve
+d i
+d l
+dAa
+daemon-journal-backup.db
+daemon-journal.csv
+daemon-journal.json
+dailyLimit
+dark
+data
+date
+dayDiffPercent
+ddd, d MMM yyyy
+defaultBalance
+description
+destructor
+direction
+dl(
+doc
+done
+e(G
+e:G
+emotion
+entry
+exit
+f@(
+fallback
+field
+fields
+filename
+flags
+focus
+followed
+form
+g@F
+g@oz
+get_Account
+get_ActualHeight
+get_ActualWidth
+get_Auto
+get_Black
+get_Blocks
+get_Bold
+get_ChangePercent
+get_Chars
+get_Checklist
+get_Children
+get_Closed
+get_ColumnDefinitions
+get_CommandText
+get_Commission
+get_Confidence
+get_ConnectionString
+get_Content
+get_ContentEnd
+get_ContentStart
+get_Count
+get_Currency
+get_CurrentAccount
+get_CurrentManagedThreadId
+get_DatabasePath
+get_Date
+get_DayOfWeek
+get_Default
+get_Direction
+get_Dispatcher
+get_Document
+get_DocumentPaginator
+get_Emotion
+get_Entry
+get_EqualityContract
+get_Error
+get_Exclamation
+get_Exit
+get_FileName
+get_FollowedRules
+get_Foreground
+get_Grade
+get_Hand
+get_Handle
+get_HasValue
+get_Height
+get_Hour
+get_Id
+get_Impact
+get_InvariantCulture
+get_IsChecked
+get_IsCompleted
+get_IsInitialized
+get_IsMouseOver
+get_IsSuccessStatusCode
+get_Item
+get_Items
+get_Key
+get_Keys
+get_LastInsertRowId
+get_Length
+get_Lots
+get_MarketState
+get_Message
+get_Mid
+get_Minutes
+get_Mistakes
+get_Month
+get_Mood
+get_Name
+get_Normal
+get_NotesRtf
+get_Now
+get_Opened
+get_Ordinal
+get_OrdinalIgnoreCase
+get_Parameters
+get_Password
+get_Path
+get_PathName
+get_Pnl
+get_PrintableAreaHeight
+get_PrintableAreaWidth
+get_Resources
+get_RiskPercent
+get_RootElement
+get_RowDefinitions
+get_ScrollableWidth
+get_SelectedItem
+get_SemiBold
+get_Session
+get_Setters
+get_SlateGray
+get_Sleep
+get_Source
+get_Spread
+get_Stale
+get_State
+get_Stop
+get_Strategy
+get_Stress
+get_Swap
+get_Symbol
+get_Tag
+get_Target
+get_Task
+get_Text
+get_TextInfo
+get_Time
+get_Timestamp
+get_Today
+get_TotalDays
+get_TotalHours
+get_Transaction
+get_Transparent
+get_Triggers
+get_UTF8
+get_UtcNow
+get_Value
+get_Values
+get_White
+get_Year
+grade
+h tt
+h:mm tt
+hero
+heroLabel
+high
+hint
+host
+https://biquote.io/api/calendar/upcoming?limit=100&countries=US,EU,GB,JP
+https://biquote.io/api/latest?
+i R
+i+9
+i1B?
+i?1
+i?7
+i?A
+i?C
+i?M
+i?_
+i?l
+i?m
+i@4
+icon
+importance
+input
+items
+j!.
+j$a
+j$a%
+j(3
+j(D
+j8)
+j88
+joo
+journal.db
+kJS
+key
+l(4
+lSystem.Resources.ResourceReader, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089#System.Resources.RuntimeResourceSet
+lZ#
+l[#
+l[+
+l[X(B
+l[sn
+label
+labels
+left
+leverage
+lots
+low
+ls1
+m0B?
+mainwindow.baml
+marketState
+max
+maxTrades
+medium
+message
+mid
+min
+mistake
+mistakes
+mode
+model
+month
+mood
+n"#
+n"%
+n"C
+n"c
+n4B?
+n@oz
+nC;
+nDX
+name
+navButtons
+note
+notes
+notesBox
+notes_rtf
+notices
+now  
+oA;
+obj
+op_Equality
+op_GreaterThanOrEqual
+op_Inequality
+op_LessThanOrEqual
+op_Subtraction
+opened
+original
+other
+p#{
+p(&
+p('
+p(-
+p(0
+p(5
+p(=
+p(?
+p(A
+p(B
+p(J
+p(L
+p(M
+p(P
+p(X
+p(Y
+p(]
+p(e
+p(k
+p*rc
+p*ri
+p*rm
+p1B?
+page
+pair
+pin
+pip
+planner
+pnl
+poN
+poO
+poP
+poW
+point
+positioned
+positive
+pou
+pow
+pox
+poy
+po}
+pr 
+pr'
+pr-
+pr-.
+pr/Z
+pr0
+pr1
+pr2#
+pr2+
+pr21
+pr8
+pr>
+prJ
+prL
+prO
+prR+
+prZ
+pr\
+pr^/
+prb1
+pre.
+preferred
+prf
+prh#
+price
+prn+
+prq-
+prv
+prw^
+prz
+pr|
+pr}
+pr~
+psq
+p} 
+p}!
+p}"
+p}#
+p}3
+p}4
+p}5
+p}K
+p}Q
+quoteLabels
+quoteTimer
+quotes
+r N
+r R
+r!.
+r"d
+r#Y
+r$1
+r$O
+r$P
+r%B
+r&U
+r''
+r(N
+r(\
+r)X
+r*2
+r*P
+r*U
+r-*
+r.O
+r.U
+r0$
+r1%
+r2U
+r2V
+r3X
+r5S
+r6"
+r6U
+r7%
+r82
+r8N
+r8P
+r9Y
+r9^
+r:O
+r:U
+r<$
+r</
+r<0
+r=)
+r>U
+r>\
+r@(
+rB"
+rBU
+rCQ
+rD[
+rFU
+rH+
+rH0
+rI'
+rIQ
+rJ/
+rJ[
+rKX
+rL 
+rLH
+rL\
+rMS
+rMY
+rNN
+rNP
+rP#
+rP1
+rQ)
+rR0
+rRO
+rRV
+rS(
+rSY
+rW(
+rW)
+rX 
+rX$
+rXU
+rY.
+rYY
+r[(
+r\ 
+r\N
+r]X
+r^\
+r_(
+r_Q
+r`0
+r`O
+range
+ranges
+rate
+rbV
+rd"
+releases
+resource
+resultRows
+rg-
+rgS
+ri'
+right
+risk
+risk_pct
+rj0
+rj\
+rmX
+rnN
+ro%
+roQ
+rows
+rpO
+rpU
+rq&
+rt 
+rt0
+ruA
+ruR
+rules
+rulesBox
+rv[
+rwS
+rx 
+rxU
+ry)
+r{^
+r~V
+saved
+search
+selected
+selectors
+sender
+session
+sessionTimer
+set_AcceptsReturn
+set_Account
+set_AllowsTransparency
+set_Background
+set_BorderBrush
+set_BorderThickness
+set_ChangePercent
+set_Checklist
+set_Child
+set_ClipToBounds
+set_Closed
+set_ColumnWidth
+set_Columns
+set_CommandText
+set_Commission
+set_Confidence
+set_Content
+set_CornerRadius
+set_Currency
+set_Cursor
+set_DialogResult
+set_Direction
+set_Emotion
+set_Entry
+set_Exit
+set_FileName
+set_Fill
+set_Filter
+set_FollowedRules
+set_FontFamily
+set_FontSize
+set_FontWeight
+set_Foreground
+set_Grade
+set_Header
+set_Height
+set_HorizontalAlignment
+set_HorizontalContentAlignment
+set_Id
+set_Impact
+set_Interval
+set_IsChecked
+set_IsOpen
+set_Item
+set_ItemsSource
+set_Lots
+set_MainWindow
+set_Margin
+set_MarketState
+set_MaxLength
+set_Maximum
+set_Mid
+set_MinHeight
+set_MinWidth
+set_Minimum
+set_Mistakes
+set_Mood
+set_Name
+set_NotesRtf
+set_Opened
+set_Orientation
+set_Owner
+set_Padding
+set_PagePadding
+set_PageSize
+set_Password
+set_Placement
+set_PlacementTarget
+set_Pnl
+set_Points
+set_Property
+set_ResizeMode
+set_RiskPercent
+set_Rows
+set_SelectedIndex
+set_SelectedItem
+set_Session
+set_Sleep
+set_Source
+set_Spread
+set_Stale
+set_StartupUri
+set_State
+set_StaysOpen
+set_Stop
+set_Strategy
+set_Stress
+set_Stroke
+set_StrokeLineJoin
+set_StrokeThickness
+set_Style
+set_Swap
+set_Symbol
+set_Tag
+set_Target
+set_Template
+set_Text
+set_TextTrimming
+set_TextWrapping
+set_Time
+set_Timeout
+set_Timestamp
+set_Title
+set_ToolTip
+set_Transaction
+set_Value
+set_VerticalAlignment
+set_VerticalContentAlignment
+set_VerticalScrollBarVisibility
+set_VisualTree
+set_Width
+set_WindowStartupLocation
+set_WriteIndented
+set_X1
+set_X2
+set_Y1
+set_Y2
+size
+sleep
+source
+spec.
+spread
+sql
+sqlite3_bind_double
+sqlite3_bind_int
+sqlite3_bind_int64
+sqlite3_bind_null
+sqlite3_bind_parameter_index
+sqlite3_bind_text
+sqlite3_changes
+sqlite3_close_v2
+sqlite3_column_bytes
+sqlite3_column_double
+sqlite3_column_int64
+sqlite3_column_text
+sqlite3_column_type
+sqlite3_errmsg
+sqlite3_exec
+sqlite3_finalize
+sqlite3_free
+sqlite3_last_insert_rowid
+sqlite3_open_v2
+sqlite3_prepare_v2
+sqlite3_step
+stale
+state
+stateMachine
+statement
+stmt
+stop
+strategies
+strategy
+stress
+subtitle
+swap
+sym
+symbol
+symbols
+symbols=
+t" @
+t" B
+t"!
+t"#
+t"@
+t"@A
+t"A
+t"C
+t"D
+t"DB
+t"E
+t"I
+t"`
+t"`?
+t"`@
+t"a
+t"a 
+t"a"
+t"c
+t"dA
+t"e
+t"i
+t@(
+t@sY
+table
+tabs
+target
+theme
+tickerOffset
+tickerTimer
+time
+timer
+timestamp
+timezone
+tip
+token
+trade
+tradeFilter
+trades
+triggeredAlerts
+type
+u:B?
+uG;
+uI(
+unknown
+until open
+usdPkrRate
+v p
+v$ 
+v$!
+v$A
+v4.0.30319
+v@(
+value
+values
+vfs
+w@oy
+watchValues
+watchlist
+well
+width
+winsqlite3.dll
+x"2
+x,http://schemas.microsoft.com/winfx/2006/xaml
+x0B?
+xA:
+xGE
+y"E
+y"c
+y%+!
+yC$
+yC:
+yE>X(Q
+yyyy-MM-dd
+z*j
+z\V
+{3<,"
+{JT
+{Jr
+|(v<
+|6X
+|FS
+|H,
+}2\
+}2o
+}loz
+~#A
+~'!
+~,Q
+~;B?
+~=D
+~>B?
+~@c

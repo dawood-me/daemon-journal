@@ -1,0 +1,43 @@
+DAEMON JOURNAL — DLL RECOVERY NOTES
+==================================
+
+Archive contents:
+- DaemonJournal.exe (4,608 bytes)
+- app/DaemonJournal.dll (169,472 bytes)
+- app/DaemonJournal.deps.json
+- app/DaemonJournal.runtimeconfig.json
+- Readme.txt
+
+Database location from README: %LocalAppData%\Daemon Journal\journal.db
+
+RECOVERED TABLE DEFINITIONS
+CREATE TABLE IF NOT EXISTS accounts(name TEXT PRIMARY KEY,type TEXT,balance REAL,currency TEXT,leverage REAL);
+CREATE TABLE IF NOT EXISTS alerts(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT,condition TEXT,price REAL,enabled INTEGER DEFAULT 1);
+CREATE TABLE IF NOT EXISTS flows(id INTEGER PRIMARY KEY AUTOINCREMENT,account TEXT,day TEXT,type TEXT,amount REAL,note TEXT);
+CREATE TABLE IF NOT EXISTS reviews(day TEXT PRIMARY KEY,well TEXT,mistake TEXT,focus TEXT);
+CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY,value TEXT);
+CREATE TABLE IF NOT EXISTS strategies(name TEXT PRIMARY KEY,state TEXT,rules TEXT,notes TEXT);
+CREATE TABLE IF NOT EXISTS trades(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT);
+CREATE TABLE IF NOT EXISTS trades(id INTEGER PRIMARY KEY AUTOINCREMENT,symbol TEXT,direction TEXT,state TEXT,account TEXT,strategy TEXT,session TEXT,grade TEXT,entry REAL,stop REAL,target REAL,exit REAL,lots REAL,risk_pct REAL,spread REAL,swap REAL,commission REAL,pnl REAL,mood REAL,confidence REAL,sleep REAL,stress REAL,followed INTEGER,emotion TEXT,mistakes TEXT,notes_rtf TEXT,checklist INTEGER,opened TEXT,closed TEXT);
+CREATE TABLE IF NOT EXISTS watchlist(symbol TEXT PRIMARY KEY);
+
+RECOVERED SEED SQL
+INSERT OR IGNORE INTO accounts(name,type,balance,currency,leverage) VALUES('Live','Live',12480,'USD',100),('Demo','Demo',50000,'USD',100),('Prop','Prop',50000,'USD',100);
+INSERT OR IGNORE INTO settings(key,value) VALUES('currency','USD'),('activeAccount','Live'),('theme','Light'),('timezone','Asia/Karachi'),('usdPkrRate',''),('pin',''),('dailyLimit','600'),('maxTrades','5'),('backup','');
+INSERT OR IGNORE INTO strategies(name,state,rules,notes) VALUES($n,'Active','','')
+INSERT OR IGNORE INTO strategies(name,state,rules,notes) VALUES('London Sweep','Active','HTF bias aligned\nLiquidity swept\nCHoCH confirmed\nFVG at entry\nInside killzone',''),('NY Reversal','Active','',''),('Asia Range Break','Testing','',''),('Old Breaker Model','Retired','','');
+INSERT OR IGNORE INTO watchlist(symbol) VALUES($s)
+INSERT OR IGNORE INTO watchlist(symbol) VALUES('XAUUSD'),('EURUSD'),('GBPUSD'),('US30'),('NAS100'),('BTCUSD'),('NVDA'),('OGDC');
+
+RECOVERED API ENDPOINTS
+https://biquote.io/api/calendar/upcoming?limit=100&countries=US,EU,GB,JP
+https://biquote.io/api/latest?
+
+RECOVERED COLOR LITERALS
+#00A85A, #0B1A33, #0F4FE2, #12B76A, #1764F5, #1A5CFF, #5B6B86, #667085, #8A97AD, #D5E0F2, #E3E9F3, #E7F8EF, #EAF1FF, #F04438, #F28A00, #F4F7FC, #F79009, #FEECEB
+
+RECOVERED TYPE/CLASS-LIKE IDENTIFIERS (string-based candidates; not guaranteed exhaustive)
+Account, AccountsPage, AnalyticsPage, CalculatorPage, CalendarPage, DashboardPage, JournalStore, MarketData, MarketPage, MarketQuote, ReportsPage, RiskPage, SettingsPage, StrategiesPage, Strategy, TradeCard, TradeEditorWindow, TradePlannerPage, TradeRecord, TradesPage, Watchlist, LegacyPlannerOrCalculator, LegacyWatchlistPage
+
+LIMITATIONS
+The archive does not include the original source, PDBs, or journal.db. This environment has no .NET SDK, ILSpy/ildasm/monodis, or .NET metadata parser available; network access for installing one is unavailable. Printable-string extraction does not recover method bodies, full signatures, control trees, or all metadata. Therefore exact full source reconstruction and exact method inventory cannot be asserted from this pass.
