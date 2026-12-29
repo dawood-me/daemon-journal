@@ -1,0 +1,27 @@
+# Binaries / prototype package
+*.exe
+*.dll
+*.zip
+runtime/
+app/
+bin/
+obj/
+dist/
+
+# Local journal data — never commit a real journal
+*.db
+*.db-wal
+*.db-shm
+journal.db
+
+# Secrets / local config
+.env
+*.local.json
+appsettings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+*.user
