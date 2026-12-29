@@ -3,11 +3,13 @@
 A mature, terminal-style trading journal for Windows — built for serious
 XAUUSD/forex traders who want Bloomberg-grade density without Bloomberg prices.
 
-> **Status (2026-12-30):** Prototype audited. The shipped prototype is a
-> compiled .NET 8 WPF app (v1.0.0); its source was not in the distribution
-> package, so this repo starts from the audited prototype inventory, the
-> reconstructed database schema, and the design plan. Daemon is the journal
-> we continue — it replaces the DCT experiment.
+> **Status (2026-12-30):** Prototype audited; ChatGPT starter source
+> reconstruction extracted into `src/` (v0.2.0-source-reconstruction).
+> It is **not the original source and not buildable yet** — the 13 Pages,
+> Helpers/UI and config JSON are missing, some lines were clipped in the
+> source PDF, and its 12-table schema differs from the original app's
+> 8-table schema. See `src/README-MISSING-FILES.md` and the verification
+> PDF. Daemon is the journal we continue — it replaces the DCT experiment.
 
 ## What the prototype already does
 
@@ -100,7 +102,10 @@ daemon-journal/
 ├── CHANGELOG.md
 ├── docs/
 │   ├── PROTOTYPE-INVENTORY.md   # audited screens, features, issues
-│   └── schema.sql               # reconstructed SQLite schema
+│   └── schema.sql               # original app SQLite schema (8 tables)
+├── src/
+│   ├── README-MISSING-FILES.md  # reconstruction status + missing files
+│   └── DaemonJournal/           # extracted ChatGPT reconstruction (46 files)
 └── .gitignore
 ```
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.0-source-reconstruction — 2026-12-30
+
+- Extracted the ChatGPT 5-part source reconstruction (64 code blocks)
+  into `src/DaemonJournal/` (46 files; Part 5 versions supersede).
+- Verified against the original compiled app inventory/schema:
+  same 13 screens and feature intent, but a reconstruction — 12-table
+  schema vs original 8, different seeds/settings keys, no Pages/
+  Helpers/UI/config, PDF-clipped lines. Not buildable yet.
+- Added `src/README-MISSING-FILES.md`; verification PDF published
+  (Daemon-Source-Verification-2026-12-30.pdf).
+
 ## v0.1.0-prototype — 2026-12-30
 
 - Audited the Daemon Journal Windows prototype (Drive ZIP, 69 MB):
