@@ -1,0 +1,78 @@
+<!-- Extracted from ChatGPT reconstruction chat (Parts 1-5), 2026-12-30.
+     WARNING: source PDF print clipped some long lines; obvious truncations
+     repaired, others may remain. Not verified buildable. -->
+<ResourceDictionary
+xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+<SolidColorBrush x:Key="PageBackground" Color="#
+<SolidColorBrush x:Key="CardBackground" Color="#
+<SolidColorBrush x:Key="PrimaryBlue" Color="#1A5
+<SolidColorBrush x:Key="PrimaryText" Color="#0B1
+<SolidColorBrush x:Key="SecondaryText" Color="#5
+<SolidColorBrush x:Key="MutedText" Color="#8A97A
+<SolidColorBrush x:Key="BorderColor" Color="#E3E
+<SolidColorBrush x:Key="ProfitGreen" Color="#12B
+<SolidColorBrush x:Key="LossRed" Color="#F04438"
+<Style TargetType="Window">
+<Setter Property="FontFamily" Value="Segoe U
+<Setter Property="Background" Value="{Static
+PageBackground}"/>
+<Setter Property="Foreground" Value="{Static
+PrimaryText}"/>
+</Style>
+<Style x:Key="CardStyle" TargetType="Border">
+<Setter Property="Background" Value="{Static
+CardBackground}"/>
+<Setter Property="BorderBrush" Value="{Stati
+BorderColor}"/>
+<Setter Property="BorderThickness" Value="1"
+<Setter Property="CornerRadius" Value="12"/>
+<Setter Property="Padding" Value="18"/>
+<Setter Property="Margin" Value="0,0,12,12"/
+</Style>
+<Style x:Key="PrimaryButton" TargetType="Button"
+<Setter Property="Background" Value="{Static
+PrimaryBlue}"/>
+<Setter Property="Foreground" Value="White"/
+<Setter Property="BorderThickness" Value="0"
+<Setter Property="Padding" Value="16,9"/>
+<Setter Property="Cursor" Value="Hand"/>
+<Setter Property="FontWeight" Value="SemiBol
+<Setter Property="Template">
+<Setter.Value>
+<ControlTemplate TargetType="Button"
+<Border Background="{TemplateBin
+Background}"
+CornerRadius="7"
+Padding="{TemplateBindin
+<ContentPresenter
+HorizontalAlignment="Center"
+VerticalAlignment="Center"/>
+</Border>
+</ControlTemplate>
+</Setter.Value>
+
+</Setter>
+</Style>
+<Style x:Key="NavigationButton" TargetType="Butt
+<Setter Property="Background" Value="Transpa
+<Setter Property="Foreground" Value="#5B6B86
+<Setter Property="BorderThickness" Value="0"
+<Setter Property="HorizontalContentAlignment
+Value="Left"/>
+<Setter Property="Padding" Value="13,10"/>
+<Setter Property="Margin" Value="0,2"/>
+<Setter Property="Cursor" Value="Hand"/>
+<Setter Property="FontSize" Value="13"/>
+</Style>
+<Style x:Key="InputStyle" TargetType="TextBox">
+<Setter Property="Padding" Value="10,8"/>
+<Setter Property="BorderBrush" Value="#DCE3E
+<Setter Property="BorderThickness" Value="1"
+<Setter Property="Background" Value="White"/
+<Setter Property="Foreground" Value="#0B1A33
+<Setter Property="VerticalContentAlignment"
+Value="Center"/>
+</Style>
+</ResourceDictionary>
