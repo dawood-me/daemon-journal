@@ -10,6 +10,15 @@ XAUUSD/forex traders who want Bloomberg-grade density without Bloomberg prices.
 > source PDF, and its 12-table schema differs from the original app's
 > 8-table schema. See `src/README-MISSING-FILES.md` and the verification
 > PDF. Daemon is the journal we continue — it replaces the DCT experiment.
+>
+> **v0.3.0-recovery-notes:** DLL string-extraction artifacts integrated
+> under `docs/recovery/` (recovery notes + 2,921-line strings dump).
+> `docs/schema.sql` now carries the **exact recovered 8-table schema**
+> verbatim (accounts, alerts, flows, reviews, settings, strategies,
+> trades, watchlist) with recovered seeds, BiQuote endpoints and colour
+> literals. This is reference data recovered from the compiled DLL —
+> **still no original source code**; method bodies/signatures were not
+> recoverable by string extraction.
 
 ## What the prototype already does
 
@@ -102,7 +111,8 @@ daemon-journal/
 ├── CHANGELOG.md
 ├── docs/
 │   ├── PROTOTYPE-INVENTORY.md   # audited screens, features, issues
-│   └── schema.sql               # original app SQLite schema (8 tables)
+│   ├── schema.sql               # exact recovered 8-table schema + seeds
+│   └── recovery/                # DLL recovery notes + strings dump
 ├── src/
 │   ├── README-MISSING-FILES.md  # reconstruction status + missing files
 │   └── DaemonJournal/           # extracted ChatGPT reconstruction (46 files)

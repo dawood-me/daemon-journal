@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.3.0-recovery-notes — 2026-12-30
+
+- Integrated ChatGPT DLL string-extraction artifacts into
+  `docs/recovery/`: `DaemonJournal_DLL_Recovery.txt` (43 lines) and
+  `DaemonJournal_DLL_Strings.txt` (2,921 lines, ASCII + UTF-16LE,
+  deduplicated). Key identifiers confirmed present: BuildNavigation,
+  ShowPage, ContentScroll, TickerScroll, SoftBlueNav, JournalStore,
+  TradeRecord, TradeEditorWindow.
+- `docs/schema.sql` updated to the exact recovered 8-table schema
+  verbatim (accounts, alerts, flows, reviews, settings, strategies,
+  trades — incl. the recovered stub statement — watchlist), with
+  recovered seed SQL, BiQuote endpoints
+  (`/api/latest`, `/api/calendar/upcoming`) and 18 colour literals.
+- Honest status: recovery notes/strings only, **no source code**;
+  string extraction cannot recover method bodies, full signatures,
+  control trees or all metadata (no PDBs/journal.db in archive).
+
 ## v0.2.0-source-reconstruction — 2026-12-30
 
 - Extracted the ChatGPT 5-part source reconstruction (64 code blocks)
