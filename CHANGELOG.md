@@ -49,3 +49,6 @@
 - v0.4.0 — market data layer: OpenBB/FRED XAUUSD daily bias card,
   connected price alerts (Windows notifications).
 - v1.0.0 — reports, signed Windows installer, public release.
+
+## v0.4.0-decompiled-source
+- Decompiled DaemonJournal.dll with ILSpy (ilspycmd 9.1): 8,556 lines C# across 16 files, MainWindow.cs 6,843 lines (all 13 pages), JournalStore, TradeEditorWindow, PinWindow, MarketData, custom Sqlite layer. BAML resources included. This is the real application logic recovered from IL.
